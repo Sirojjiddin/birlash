@@ -1,0 +1,50 @@
+/* Kurslar katalogi. min.css dagi o'zgaruvchilarni ishlatadi, eng oxirida ulanadi. */
+html body.hc.hc{--bg:#000;--sf:#000;--sf2:#000;--ln:#fff;--tx:#fff;--mu:#fff;--ac:#0b57d0}
+html body.hc.hc :is(a,button,input):focus-visible{outline:3px solid #ffd400}
+.bl.cat-on>:is(.bl-head,.bl-main,.bl-aside){display:none!important}
+.bl-cat{grid-column:2/-1;grid-row:1/-1;display:flex;flex-direction:column;gap:16px;color:var(--tx)}
+@media(max-width:700px){.bl-cat{grid-column:1;grid-row:auto}}
+html body .bl-cat.bl-cat h2{margin:0;font-size:clamp(24px,3vw,34px);letter-spacing:-.02em;text-align:left}
+.ct-bar,.ct-theme,.ct-actions,.ct-find-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ct-bar{justify-content:space-between}
+html body main #home#home .bl .bl-cat button[aria-pressed=true]{background:var(--ac)!important;border-color:var(--ac)!important;color:#fff!important}
+html body.home-on #home .bl .bl-cat button,#ctFind button{padding:8px 14px}
+.ct-bar kbd{margin-left:8px;font:12px ui-monospace,monospace;border:1px solid var(--ln);border-radius:5px;padding:1px 6px}
+.ct-cols{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;margin-top:12px;align-items:start}
+@media(max-width:900px){.ct-cols{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:901px){.ct-filter>summary{display:none}}
+.ct-filter summary{cursor:pointer;font-weight:700}
+.ct-filter fieldset{border:0;border-bottom:1px solid var(--ln);margin:0;padding:8px 0 12px}
+.ct-filter legend{font-weight:700;padding:8px 0 2px;float:left;width:100%}
+.ct-filter label{display:flex;align-items:center;gap:10px;min-height:32px;cursor:pointer;clear:both;font-size:14px}
+.ct-filter label small{margin-left:auto}
+html body main .ct-filter input[type=checkbox]{width:16px;height:16px;min-height:0;margin:0;accent-color:var(--ac)}
+.ct-filter button{margin-top:10px!important}
+.ct-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));border-top:1px solid var(--ln);border-left:1px solid var(--ln)}
+.ct-card{display:flex;flex-direction:column;gap:8px;padding:18px;border:solid var(--ln);border-width:0 1px 1px 0;color:var(--tx);text-decoration:none;text-align:left;min-height:160px}
+.ct-card:hover,.ct-card:focus-visible{background:var(--sf2);box-shadow:inset 0 2px 0 var(--ac)}
+.ct-card b{font-size:17px}
+.ct-card small{color:var(--mu);font-size:13px;line-height:1.5}
+.ct-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;font-size:12px}
+.ct-meta>span{border:1px solid var(--ln);border-radius:4px;padding:2px 7px}
+.ct-none{padding:32px;text-align:center}
+.ct-lesson{max-width:680px;text-align:left;line-height:1.6}
+.ct-lesson a{display:inline-block;color:var(--tx);padding:8px 0}
+.ct-lesson ol{padding:0;counter-reset:s;list-style:none}
+.ct-lesson li{counter-increment:s;display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--ln)}
+.ct-lesson li::before{content:counter(s);flex:none;width:28px;height:28px;border:1px solid var(--ln);border-radius:6px;display:grid;place-items:center;font-size:13px}
+html body main #home#home .bl .bl-cat .ct-go{background:var(--ac)!important;color:#fff!important;border-color:var(--ac)!important}
+#ctFind{width:min(560px,92vw);max-height:70vh;padding:12px;background:var(--sf);color:var(--tx);border:1px solid var(--ln);border-radius:14px}
+#ctFind::backdrop{background:#000a}
+.ct-find-top{flex-wrap:nowrap;margin-bottom:8px}
+html body #ctFind input{flex:1;min-width:0;min-height:44px;padding:8px 12px;background:var(--sf2);color:var(--tx);border:1px solid var(--ln);border-radius:8px;font-size:16px}
+#ctFind button{background:var(--sf2);color:var(--tx);border:1px solid var(--ln);border-radius:8px;cursor:pointer}
+#ctFind .ct-card{min-height:0;border-width:0 0 1px;gap:4px;padding:12px}
+/* Menyudagi tanlangan bo'lim ko'rinsin (min.css da umumiy button qoidasi uni bosib ketgan) */
+html body main #home#home .bl .bl-nav button.on{background:var(--ac)!important;border-color:var(--ac)!important;color:#fff!important;-webkit-text-fill-color:#fff}
+html body main #home#home .bl .bl-nav button.on *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+/* eski details/form uslublari filtrga o'tmasin */
+html body main #home#home .bl .ct-filter,html body main #home#home .bl .ct-filter :is(summary,form,fieldset){background:transparent!important;box-shadow:none!important;border-radius:0}
+html body main #home#home .bl .ct-filter{border:0!important;padding:0;margin:0}
+@media(max-width:900px){html body main #home#home .bl .ct-filter{border:1px solid var(--ln)!important;border-radius:10px;padding:0 12px}.ct-filter summary{display:flex;align-items:center}}
+html body main #home#home .bl .ct-filter legend{color:var(--tx)!important;-webkit-text-fill-color:var(--tx)!important}

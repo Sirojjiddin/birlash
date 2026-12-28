@@ -1,0 +1,69 @@
+/* Bosh sahifa: yorug' dashboard. Faqat body.home-on ichida ishlaydi (fix.css dan keyin ulanadi). */
+html body.home-on{--ink:#171b33;--mute:#62667f;--line:#e8e9f3;--vio:#4a27a8;background:linear-gradient(145deg,#4a27a8,#5a2fc0) fixed!important;color:var(--ink);color-scheme:light}
+html body.home-on :is(header.top,#sideMenu,.home-bg,.aurora,.dash-layout,.dash-topbar){display:none!important}
+html body.home-on.has-rail main,html body.home-on main{padding:clamp(8px,2vw,24px)!important;margin:0 auto!important;max-width:1360px;width:100%;box-sizing:border-box}
+html body.home-on #home .home-grid{display:block;background:none!important;padding:0;border:0;box-shadow:none;max-width:none;margin:0}
+html body.home-on #home :is(.side-tx,.side-rx,.home-center,#goRecv){display:none!important}
+.bl{display:grid;grid-template-columns:216px minmax(0,1fr) 290px;grid-template-areas:"nav head head" "nav main aside";gap:20px;background:#f8f9fc;border-radius:24px;padding:20px;text-align:left;box-shadow:0 24px 60px #1b0b5266;min-height:640px}
+.bl *{box-sizing:border-box;min-width:0}
+.bl [hidden]{display:none!important}
+.bl-nav{grid-area:nav;display:flex;flex-direction:column;gap:4px;border-right:1px solid var(--line);padding-right:16px}
+.bl-brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;margin:4px 8px 20px}
+.bl-brand img{width:36px;height:36px}
+html body.home-on #home .bl button{font:inherit;cursor:pointer;margin:0;width:auto;text-transform:none;box-shadow:none;transform:none}
+html body.home-on #home .bl-nav button{display:flex;align-items:center;gap:12px;background:none;border:0;border-radius:10px;padding:11px 12px;color:var(--mute);text-align:left;white-space:nowrap}
+.bl-nav svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;flex:none}
+html body.home-on #home .bl-nav button:is(:hover,.on){background:#eeeafd;color:var(--vio)}
+.bl-head{grid-area:head}
+html body.home-on #home .bl-head h1{margin:0;font-size:clamp(24px,3vw,34px);color:var(--ink);text-align:left;letter-spacing:-.02em}
+.bl-head p{margin:6px 0 0;color:var(--mute)}
+.bl-main{grid-area:main;display:grid;gap:16px;align-content:start}
+.bl-roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+html body.home-on #home .bl #goHost{display:flex!important;flex-direction:column;align-items:flex-start;gap:12px;padding:20px;border:1px solid #aedcf7;border-radius:18px;background:linear-gradient(150deg,#d9f0fd,#bfe5fb)!important;color:var(--ink);text-align:left;width:100%}
+.bl-join{display:flex;flex-direction:column;gap:12px;padding:20px;border:1px solid #f1c3d5;border-radius:18px;background:linear-gradient(150deg,#fbe4ed,#f6cbdb)}
+.bl-ico{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:#3b8fc4;color:#fff}
+.bl-join .bl-ico{background:#c0557e}
+.bl-ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.6}
+.bl-roles b{font-size:21px}.bl-roles small{color:#474c66;font-size:14px;line-height:1.5}
+.bl-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;font-size:13px}
+.bl-chips span{padding:8px 13px;border-radius:999px;background:#ffffffa8}
+.bl-chips .go{background:#24709f;color:#fff;border-radius:10px;font-weight:600}
+.bl-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+html body.home-on #home .bl-row input{flex:1 1 130px;width:auto;margin:0;min-height:42px;padding:8px 12px;border:1px solid #e3b5c8;border-radius:10px;background:#fff;color:var(--ink);font-size:16px;text-align:left}
+html body.home-on #home .bl-row button{flex:1 0 auto;border:0;border-radius:10px;padding:10px 18px;background:#a93e68;color:#fff;font-weight:600}
+.bl-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+html body.home-on #home .bl-card h2{margin:0;font-size:16px;color:var(--ink);text-align:left}
+.bl-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.bl-tabs{background:#f1f2f8;border-radius:10px;padding:3px}
+html body.home-on #home .bl-tabs button{border:0;background:none;color:var(--mute);border-radius:8px;padding:6px 12px;font-size:13px}
+html body.home-on #home .bl-tabs button.on{background:#fff;color:var(--ink)}
+.bl-chart svg{display:block;width:100%;height:auto}
+.bl-empty{color:var(--mute);font-size:14px;line-height:1.5;margin:8px 0}
+.bl-aside{grid-area:aside;display:flex;flex-direction:column;gap:16px}
+html body.home-on #home .bl-room{display:block;width:100%;text-align:left;background:#f4f2fe;border:0;border-radius:12px;padding:12px;margin-top:8px;color:var(--ink)}
+.bl-room small{display:block;color:var(--mute)}
+html body.home-on #home #resume{display:block;width:100%;padding:16px;border:0;border-radius:14px;background:var(--vio);color:#fff;text-decoration:none;text-align:left;font-weight:600}
+html body.home-on #home #resume[hidden]{display:none}
+html body.home-on #home .center-box{margin:0;max-width:none;width:100%;background:#fff;border:1px solid var(--line);border-radius:18px;color:var(--ink)}
+html body.home-on #home .center-box[hidden]{display:none}
+html body.home-on #home .center-box input{background:#fff;color:var(--ink);border:1px solid #d9daea}
+html body.home-on .footer,html body.home-on footer{background:none!important;border:0}
+html body.home-on footer :is(p,span){color:#e4dcff}
+.bl :focus-visible{outline:3px solid #7c5cff;outline-offset:2px}
+.bl:has(#goHost[hidden]) .host-only{display:none!important}
+/* planshet */
+@media(max-width:1100px){.bl{grid-template-columns:64px minmax(0,1fr);grid-template-areas:"nav head" "nav main" "nav aside"}.bl-nav{padding-right:10px}.bl-brand span,.bl-nav button span{display:none}.bl-brand{margin:4px 4px 16px}}
+/* telefon: menyu pastga emas, tepaga gorizontal */
+@media(max-width:700px){.bl{grid-template-columns:minmax(0,1fr);grid-template-areas:"nav" "head" "main" "aside";padding:14px;border-radius:18px;gap:16px}.bl-nav{flex-direction:row;overflow-x:auto;border:0;border-bottom:1px solid var(--line);padding:0 0 10px;scrollbar-width:none;align-items:center}.bl-brand{margin:0 8px 0 0}.bl-roles{grid-template-columns:minmax(0,1fr)}}
+/* xona sahifasi: suzuvchi tugma kontentni yopmasin */
+@media(min-width:701px){body.bx-modern:not(.home-on) main{padding-right:76px!important}}
+html body.home-on #sideMenu#sideMenu{display:none!important}
+/* fix.css dagi !important qorong'i ranglarni bosh sahifada bekor qilish */
+/**/html body.home-on main #home .bl .bl-card h2{color:var(--ink)!important;-webkit-text-fill-color:var(--ink)}
+html body.home-on main #home .bl input:not([type=checkbox]):not([type=radio]){background:#fff!important;color:#171b33!important;border:1px solid #d9b3c6!important}
+html body.home-on{min-height:100dvh}
+html body.home-on main #home .bl .bl-card h2{color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important}
+html:has(body.home-on){background:#4a27a8!important}
+/* xizmatlar tugmasi: pastki o'ng burchakda, kontentni yopmaydi */
+html body #svcDock{top:auto;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:none}
+.bl{grid-template-rows:auto 1fr}@media(max-width:1100px){.bl{grid-template-rows:auto auto 1fr auto}}@media(max-width:700px){.bl{grid-template-rows:none;min-height:0}}
