@@ -1,0 +1,59 @@
+(() => {
+  const tab = document.getElementById('tabGames'); if (!tab) return;
+  const card = tab.querySelector('.game-card');
+  const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+
+  // Katalog: kategoriyalar + o'yin muqovalari
+  const wordy = el('div', 'game-item');
+  wordy.innerHTML = `<p class="muted">Navbat bilan inglizcha so'z yozing: keyingi so'z oldingisining oxirgi harfidan boshlanadi. So'zlar takrorlanmaydi, ulgurmagan chiqib ketadi.</p>
+    <label class="ai-f"><span>Har bir navbat</span><select id="wdDur"><option value="10">10 soniya</option><option value="15" selected>15 soniya</option><option value="20">20 soniya</option></select></label>
+    <label class="sw"><span>Transmitter ham o'ynasin</span><input type="checkbox" class="tg" id="wdHost" checked></label>
+    <button id="wdGo" class="primary wide">Wordy'ni boshlash</button>`;
+  const items = [wordy, ...card.querySelectorAll('.game-item')];
+  const meta = [['Wordy', 'So‘z', 'Ab', '#6b5cff'], ['Luck o‘yini', 'Omad', '🎰', '#c2417a'], ['Tez bos', 'Tezkor', '⚡', '#d97a1e'],
+    ['Tap-poyga', 'Tezkor', '👆', '#1f8a70'], ['Raqamni top', 'Mantiq', '🔢', '#2563a8'], ['Kichik · Katta', 'Mantiq', '↕', '#7a3b9e']];
+  card.querySelector('.pn-nav')?.remove(); card.removeAttribute('data-pn');
+  const cats = el('div', 'gx-cats'), grid = el('div', 'gx-grid'), panel = el('div', 'gx-panel');
+  const tiles = items.map((it, i) => {
+    const [name, cat, ico, color] = meta[i];
+    it.removeAttribute('data-pane'); it.hidden = true; panel.append(it);
+    const b = el('button', 'gx-tile'); b.type = 'button'; b.dataset.cat = cat; b.style.setProperty('--c', color);
+    b.append(el('span', 'gx-art', ico), el('b', '', name), el('small', '', cat));
+    b.onclick = () => { items.forEach(x => x.hidden = x !== it); tiles.forEach(t => t.setAttribute('aria-pressed', t === b)); panel.scrollIntoView({ block: 'nearest' }); };
+    grid.append(b); return b;
+  });
+  ['Hammasi', 'So‘z', 'Tezkor', 'Mantiq', 'Omad'].forEach((c, i) => {
+    const b = el('button', i ? '' : 'on', c); b.type = 'button';
+    b.onclick = () => { [...cats.children].forEach(x => x.classList.toggle('on', x === b)); tiles.forEach(t => t.hidden = i > 0 && t.dataset.cat !== c); };
+    cats.append(b);
+  });
+  card.append(cats, grid, panel);
+  wordy.querySelector('#wdGo').onclick = () => send({ type: 'wd-start', dur: +document.getElementById('wdDur').value, hostPlays: document.getElementById('wdHost').checked });
+
+  // O'yin oynasi (hamma qurilmada)
+  const box = el('div', 'wd'); box.hidden = true;
+  box.innerHTML = `<div class="wd-in"><header><b>Wordy</b><span class="wd-time"></span><button type="button" class="wd-x">Yopish</button></header>
+    <div class="wd-players"></div><h3 aria-live="polite"></h3><p class="wd-msg" role="alert"></p><ol></ol>
+    <form><input maxlength="30" autocomplete="off" autocapitalize="off" spellcheck="false"><button>Yuborish</button></form></div>`;
+  document.body.append(box);
+  const q = s => box.querySelector(s), input = q('input');
+  let st, end = 0;
+  setInterval(() => { if (!box.hidden && st) q('.wd-time').textContent = st.over || st.checking ? '' : Math.ceil(Math.max(0, end - Date.now()) / 1000) + ' s'; }, 200);
+  q('form').onsubmit = e => { e.preventDefault(); if (input.value.trim()) { q('.wd-msg').textContent = ''; send({ type: 'wd-word', word: input.value }); } };
+  q('.wd-x').onclick = () => { if (st && !st.over && st.host) { if (window.confirm("O'yin to'xtatilsinmi?")) send({ type: 'wd-stop' }); } else box.hidden = true; };
+  window.WD = {
+    no: m => { q('.wd-msg').textContent = m.message; },
+    on(m) {
+      const newWord = !st || st.words.length !== m.words.length || st.turn !== m.turn;
+      st = m; end = Date.now() + m.left; box.hidden = false;
+      if (newWord) { input.value = ''; q('.wd-msg').textContent = ''; }
+      if (m.note) q('.wd-msg').textContent = m.note;
+      q('.wd-players').replaceChildren(...m.players.map(p => el('span', p.out ? 'out' : p.n === m.turn ? 'on' : '', p.n)));
+      q('h3').textContent = m.over ? (m.winner ? `🏆 G‘olib: ${m.winner}` : 'O‘yin tugadi') : m.checking ? 'AI tekshiryapti…'
+        : `${m.mine ? 'Sizning navbatingiz' : m.turn + ' yozyapti'}: ${m.need ? '“' + m.need + '” harfidan' : 'istalgan inglizcha so‘z'}`;
+      q('ol').replaceChildren(...m.words.slice().reverse().map(w => { const li = el('li'); li.append(el('b', '', w.w), el('span', '', w.mean), el('small', '', w.by)); return li; }));
+      q('form').hidden = !m.mine; input.disabled = m.checking;
+      if (m.mine && !m.checking) input.focus();
+    },
+  };
+})();
