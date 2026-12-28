@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Birlash">
-<rect width="512" height="512" rx="128" fill="#6a4ae0"/>
-<path d="M256 256V116M256 256L134 342M256 256l122 86" stroke="#fff" stroke-width="34" stroke-linecap="round"/>
-<circle cx="256" cy="116" r="52" fill="#7ee0f2"/><circle cx="134" cy="342" r="52" fill="#ff8fbc"/><circle cx="378" cy="342" r="52" fill="#ffd36b"/>
-<circle cx="256" cy="256" r="64" fill="#fff"/>
-</svg>
