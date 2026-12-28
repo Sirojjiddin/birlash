@@ -1,0 +1,97 @@
+/* Xona sahifasi: yagona binafsha palitra va moslashuvchan joylashuv */
+html body.bx-modern{--bg:#14112b;--card:#1d1a3b;--card2:#26224a;--line:#3a3666;--txt:#f1effc;--mut:#b4b0d6;--pri:#8b7bff;background:#14112b!important;color:#f1effc}
+html body.bx-modern :is(header.top,#sideMenu){background:#1a1735!important;border-color:#3a3666!important;color:#f1effc}
+html body.bx-modern #sideMenu button{color:#c9c5ee!important}
+html body.bx-modern #sideMenu button:is(:hover,[aria-current],.on){background:#362f6e!important;color:#fff!important}
+html body.bx-modern main :is(.card,.tabs,.fn-sub,.pn-nav,details){background:#1d1a3b;border-color:#3a3666;color:#f1effc}
+html body.bx-modern main :is(h2,h3,summary,summary b,label){color:#f1effc!important;-webkit-text-fill-color:#f1effc}
+html body.bx-modern main button:is(.sec,.tab,.chipbtn,.link),html body.bx-modern .pn-nav button{background:#2b2756!important;border:1px solid #46407c!important;color:#f1effc!important;opacity:1}
+html body.bx-modern main button:is(.primary,.tab.on,.chipbtn.on),html body.bx-modern .pn-nav button.on{background:linear-gradient(135deg,#5b55e0,#7c46d6)!important;border-color:transparent!important;color:#fff!important}
+html body.bx-modern main button:disabled{opacity:.55}
+html body.bx-modern main :is(input:not([type=checkbox],[type=radio],[type=range],[type=file]),textarea,select){background:#15132e!important;color:#f1effc!important;border:1px solid #46407c!important;border-radius:12px;min-height:44px;padding:10px 12px;max-width:100%}
+html body.bx-modern #bankQ{width:100%;box-sizing:border-box}
+html body.bx-modern .bank-mix{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+html body.bx-modern .bank-mix #bankN{flex:0 0 96px;width:96px;text-align:center}
+html body.bx-modern .bank-mix #bankMix{flex:1 1 200px}
+body.bx-modern :is(main,main *){min-width:0;box-sizing:border-box}
+@media(max-width:700px){
+  body.bx-modern #hostTabs,body.bx-modern #qzSub{display:flex;overflow-x:auto;gap:6px;scrollbar-width:none}
+  body.bx-modern #hostTabs>button,body.bx-modern #qzSub>button{flex:1 0 auto;padding:10px 12px}
+  body.bx-modern .btn-row{display:grid;grid-template-columns:1fr}
+}
+/* yagona fon, navbar va bosh sahifa */
+html body.bx-modern{color-scheme:dark;background:radial-gradient(900px 500px at 85% -10%,#3b2a7a66,transparent),radial-gradient(800px 500px at -10% 100%,#1d4f7a55,transparent),#14112b fixed!important}
+body.bx-modern .orb,body.bx-modern .grid-bg,#bxPeriod,#bxMode,.dash-topbar{display:none!important}
+html body.bx-modern header.top{background:#1a1735f2!important;border-bottom:1px solid #3a3666;box-shadow:none;backdrop-filter:blur(10px)}
+html body.bx-modern #home :is(h1,.sub,.side b,.side small,.ft){color:#f1effc}
+html body.bx-modern #home .side{background:#1d1a3b;border:1px solid #3a3666}
+html body.bx-modern #home .cards .big{background:linear-gradient(135deg,#2f80ed,#7b4dff)!important;border:0;box-shadow:0 18px 40px #4b4dff55;color:#fff}
+html body.bx-modern #home .cards .big.alt{background:linear-gradient(135deg,#ff5f8f,#ff9a3d)!important;box-shadow:0 18px 40px #ff6a7a55}
+html body.bx-modern #home .cards .big :is(b,small,.ico,.role-tip){color:#fff;-webkit-text-fill-color:#fff}
+@media(min-width:0px){body.bx-modern.has-rail main{padding-left:78px}}
+@media(min-width:901px){body.bx-modern.has-rail main{margin-left:auto;margin-right:auto}}
+html body.bx-modern #sideMenu.wt-rail{position:fixed!important;left:0!important;top:0!important;width:68px!important;height:100dvh!important;max-height:none!important;margin:0!important;padding:12px 8px!important;border-radius:0!important;box-sizing:border-box;flex-direction:column!important;align-items:center;overflow-y:auto;z-index:60}
+html body.bx-modern #sideMenu.wt-rail [data-go]{width:48px!important;min-height:48px;padding:0!important;justify-content:center}
+html body.bx-modern main,html body.bx-modern #home,html body.bx-modern #home :is(.home-grid,.home-center,.hero,.cards){background-color:transparent!important;background-image:none!important;box-shadow:none}
+html body.bx-modern.has-rail main,html body.bx-modern.has-rail header.top{margin-left:0!important;padding-left:80px!important;box-sizing:border-box;width:100%;max-width:100%}
+html body.bx-modern footer{background:transparent!important}
+/* navbar brendi, telefonda menyu, faol tugma */
+html body.bx-modern header.top .logo{display:flex!important;visibility:visible!important;opacity:1!important;align-items:center;gap:10px;color:#fff}
+html body.bx-modern header.top .logo *:not([hidden]){visibility:visible!important;opacity:1}
+html body.bx-modern header.top .logo :is(#brandText,#brandName){display:inline!important;color:#fff;-webkit-text-fill-color:#fff}
+html body.bx-modern.has-rail #sideMenu.wt-rail:not([hidden]){display:flex!important}
+html body.bx-modern #sideMenu.wt-rail [data-go][data-go]{background:transparent!important}
+html body.bx-modern #sideMenu.wt-rail [data-go][data-go]:is([aria-current],:hover){background:#4b3fb0!important}
+html body.bx-modern #sideMenu.wt-rail:not([hidden]){display:flex!important;visibility:visible!important;opacity:1!important;transform:none!important;translate:none!important;clip-path:none!important;pointer-events:auto!important}
+html body.bx-modern #sideMenu.wt-rail [data-go][data-go]{display:flex!important;flex:none!important;opacity:1!important;visibility:visible!important;align-items:center}
+html body.bx-modern #sideMenu.wt-rail .sm-i{display:grid!important;place-items:center}
+html body.bx-modern #sideMenu.wt-rail .sm-i svg{width:20px;height:20px}
+
+/* Transmitter sahifasi: yorug' mavzu ham ichki kartalarni oq rangga
+   almashtirmasin - xona, tablar va media maydonlari bir xil to'q palitrada. */
+html body.casting #host :is(.room,#rcStrip,#hostTabs) ,
+html body.casting #host #tabMedia > .card{
+  background:#1d1a3b!important;
+  border-color:#3a3666!important;
+  color:#f1effc!important;
+  box-shadow:0 14px 38px rgba(8,12,35,.24)!important;
+}
+html body.casting #host .room-code,
+html body.casting #host .room-code small,
+html body.casting #host #rcStrip summary,
+html body.casting #host #rcStrip summary b,
+html body.casting #host #rcStrip .muted,
+html body.casting #host #tabMedia > .card :is(h2,h3,b,label,span,small){
+  color:#f1effc!important;
+  -webkit-text-fill-color:#f1effc;
+}
+html body.casting #host .room-code .code{
+  color:#f1effc!important;
+  -webkit-text-fill-color:#f1effc!important;
+  background:none!important;
+  text-shadow:none;
+}
+html body.casting #host #hostTabs .tab{
+  background:#26224a!important;
+  border:1px solid #46407c!important;
+  color:#c9c5ee!important;
+}
+html body.casting #host #hostTabs .tab.on{
+  background:linear-gradient(135deg,#5b55e0,#7c46d6)!important;
+  border-color:transparent!important;
+  color:#fff!important;
+}
+html body.casting #host .room-link input,
+html body.casting #host #tabMedia :is(input:not([type=checkbox],[type=radio],[type=file]),textarea,select),
+html body.casting #host #tabMedia .drop{
+  background:#15132e!important;
+  border-color:#46407c!important;
+  color:#f1effc!important;
+}
+html body.casting #host #tabMedia .drop{
+  border-style:dashed!important;
+}
+html body.casting #host #tabMedia .drop :is(b,span,small){
+  color:#c9c5ee!important;
+  -webkit-text-fill-color:#c9c5ee;
+}
