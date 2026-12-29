@@ -1,0 +1,42 @@
+body:has(#recv:not([hidden])){background:radial-gradient(50% 45% at 0 0,#4f46e53d,transparent),radial-gradient(45% 45% at 100% 30%,#7c3aed38,transparent),radial-gradient(45% 40% at 45% 110%,#2563eb30,transparent),#08080e fixed!important}
+#recv:not([hidden]){max-width:1120px!important;width:100%!important;margin-inline:auto}
+#recv>.card:has(>.r-head){max-width:none!important;background:#0f0f1ab8!important;border:1px solid #ffffff16!important;border-radius:28px;padding:28px;box-shadow:0 28px 70px -18px #000a;color:#f1f5f9}
+#recv .slot .cover{position:relative;background:radial-gradient(circle,#7c3aed55,transparent 60%),#ffffff05;border-radius:22px}
+#recv .slot .cover::before,#recv .slot .cover::after{content:"";position:absolute;width:120px;height:120px;border:1px solid #a78bfa;border-radius:50%;animation:ring 3.2s ease-out infinite}
+#recv .slot .cover::after{animation-delay:1.6s}
+@keyframes ring{from{transform:scale(.7);opacity:.7}to{transform:scale(1.9);opacity:0}}
+#recv input[type=range]{accent-color:#8b5cf6}
+#recv .mini-acc{background:#ffffff0a;border:1px solid #ffffff14;border-radius:16px;padding:12px}
+@media (min-width:900px){#recv>.card:has(>.r-head){display:grid!important;grid-template-columns:minmax(0,2fr) minmax(0,1fr)!important;column-gap:28px;align-content:start;grid-auto-flow:row dense}
+#recv>.card:has(>.r-head)>*{grid-column:1}#recv .r-head{grid-column:1/-1;border-bottom:1px solid #ffffff12;padding-bottom:14px}
+#recv .slot{grid-row:span 4;min-height:300px}#recv .slot .cover{min-height:300px}
+#recv .r-status,#recv .vol:not(details .vol),#recv #volNote,#recv .reactbar,#recv .mini-acc,#recv .card>.mini-acc{grid-column:2!important}}
+@media (prefers-reduced-motion:reduce){#recv .cover::before,#recv .cover::after{animation:none}}
+body:has(#recv:not([hidden])) main{max-width:1160px!important}
+body:has(#recv:not([hidden])) main{background:transparent!important}
+/* Kirish sahifasi: chapda profil va kod, o'ngda ochiq xonalar */
+#join input:not([type=search]){width:100%;box-sizing:border-box}
+.jn-main,.jn-rooms{min-width:0}
+.jn-main{display:flex;flex-direction:column;gap:14px}
+#join .card{margin:0}
+.jn-head{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.jn-head>b{font-size:20px;overflow-wrap:anywhere}
+.jn-ava{flex:none;width:72px;height:72px;border-radius:50%;background:#6d4aff;color:#fff;display:grid;place-items:center;overflow:hidden;font-size:26px}
+.jn-ava svg{width:52px;height:52px;fill:currentColor;align-self:end}
+.jn-ava b:empty,.jn-ava b:not(:empty)~svg,.jn-ava.has svg{display:none}
+#codeBox label{display:block;font-size:18px;font-weight:700;margin-bottom:8px}
+#join #codeIn{height:92px;font-size:44px;letter-spacing:.25em;padding:0 0 0 .25em;border:2px solid #6d4aff!important;border-radius:18px!important}
+#join #codeIn:focus{outline:3px solid #a78bfa;outline-offset:2px}
+.jn-title{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.jn-title h2{margin:0;font-size:20px}
+.jn-rooms input{width:100%;box-sizing:border-box;margin:12px 0}
+#join:not([hidden]){display:grid;gap:14px;grid-template-columns:minmax(0,1fr);align-items:start}
+#join>.back{justify-self:start;padding-inline:16px}
+#join>h1{margin:0}
+@media (min-width:900px){
+body:has(#join:not([hidden])) main{max-width:1100px!important}
+#join:not([hidden]){width:100%;max-width:1060px!important;margin-inline:auto;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+#join>.back,#join>h1{grid-column:1/-1}
+.jn-rooms{align-self:stretch}
+.jn-rooms .orbs{max-height:62vh}
+}

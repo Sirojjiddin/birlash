@@ -1,0 +1,66 @@
+/* Ultra minimal qatlam: hamma joyda bitta palitra, tun/kun. Eng oxirida ulanadi. */
+html body.bx-period-night,html body{--bg:#0f1016;--sf:#171922;--sf2:#1f212c;--ln:#2b2e3c;--tx:#eef0f6;--mu:#9a9fb3;--ac:#6c5ce7}
+html body.bx-period-day{--bg:#f5f6f9;--sf:#fff;--sf2:#f0f1f5;--ln:#e3e5ec;--tx:#171925;--mu:#62667a}
+html body:is(*,#_){background:var(--bg)!important;color:var(--tx)!important}
+html body .orb:not([role=option]),html body .grid-bg{display:none!important}
+html body:is(*,#_) :is(header.top,#sideMenu,.bl,.bl-nav){background:var(--sf)!important;border-color:var(--ln)!important;box-shadow:none!important}
+html body:is(*,#_) main :is(.card,.bl-card,.bl-join,#goHost,.room,.game-item,.acc,.ai-box,.ai-more),html body:is(*,#_) :is(#drawer,#moreDlg){background:var(--sf)!important;border:1px solid var(--ln)!important;border-radius:14px!important;box-shadow:none!important;color:var(--tx)!important}
+html body:is(*,#_) :is(main,#drawer,#moreDlg,.bl) :is(h1,h2,h3,h4,p,b,label,summary,li,span,div){color:var(--tx)!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important}
+html body:is(*,#_) :is(main,#drawer,#moreDlg,.bl) :is(small,.muted,.bl-empty){color:var(--mu)!important;-webkit-text-fill-color:currentColor!important}
+html body:is(*,#_) :is(#hostTabs,#qzSub,.pn-nav){background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;gap:6px!important}
+html body:is(*,#_) :is(main,#drawer,#moreDlg,header.top) :is(button,select),html body:is(*,#_) #sideMenu button{background:var(--sf2)!important;border:1px solid var(--ln)!important;border-radius:10px!important;box-shadow:none!important;color:var(--tx)!important;-webkit-text-fill-color:currentColor!important;transform:none!important;filter:none}
+html body:is(*,#_) :is(main,#drawer,#moreDlg) :is(input:not([type=checkbox],[type=radio],[type=range]),textarea,select){background:var(--sf2)!important;border:1px solid var(--ln)!important;border-radius:10px!important;color:var(--tx)!important;-webkit-text-fill-color:currentColor!important}
+html body:is(*,#_) :is(main,#drawer,#moreDlg) :is(button.primary,button.tab.on,.chipbtn.on,.pn-nav button.on,.bl-join button,.bl-tabs button.on),html body:is(*,#_) #sideMenu button[aria-current],html body:is(*,#_) .bl-nav button.on{background:var(--ac)!important;border-color:var(--ac)!important;color:#fff!important}
+html body:is(*,#_) :is(button.primary,button.on,.bl-join button,[aria-current]) *{color:#fff!important}
+html body:is(*,#_) .bl-nav button:not(.on){background:transparent!important;border-color:transparent!important;color:var(--mu)!important}
+html body:is(*,#_) #goHost .bl-chips .go{background:var(--ac)!important;color:#fff!important;border-radius:8px;padding:8px 12px}
+html body:is(*,#_) .bl-apps button{background:var(--sf2)!important;border:1px solid var(--ln)!important;border-left:3px solid var(--c)!important}
+html body:is(*,#_) header.top #brandName{color:var(--tx)!important;-webkit-text-fill-color:currentColor!important}
+html body header.top #bxPeriod#bxPeriod{display:inline-flex!important}
+html body #sideMenu .sm-burger{width:44px;height:44px;min-height:44px;display:grid;place-content:center;gap:5px;padding:0;cursor:pointer}
+.sm-burger i{display:block;width:18px;height:2px;border-radius:2px;background:var(--tx)}
+#moreDlg{width:min(560px,92vw);max-height:80vh;padding:18px}
+#moreDlg::backdrop{background:#0008}
+.more-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.more-grid button{padding:14px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:4px}
+html body :focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+/* Skrinshotda topilgan kamchiliklar */
+html body.home-on #home#home .bl .bl-roles #goHost#goHost{background:var(--sf)!important;border:1px solid var(--ln)!important}
+html body:is(*,#_) #goHost :is(b){color:var(--tx)!important;-webkit-text-fill-color:currentColor!important}
+html body:is(*,#_) #goHost :is(small,.bl-chips span:not(.go)){color:var(--mu)!important;-webkit-text-fill-color:currentColor!important}
+html body:is(*,#_) #goHost .bl-chips span:not(.go){background:var(--sf2)!important;border-radius:8px}
+html body:is(*,#_) :is(main,#host,.app-shell){background:transparent!important}
+html body:is(*,#_) .bl .bl-tabs{background:transparent!important;border:0!important;display:flex;gap:6px}
+html body:is(*,#_) .bl-nav button .mi-i{font-style:normal;width:20px;text-align:center;font-size:18px;color:inherit!important}
+html body header.top #bxPeriod#bxPeriod span:first-child{display:inline!important;font-size:16px}
+html body :is(button,input,select){transition:background-color .15s,border-color .15s}
+html body:is(*,#_) main button:not(.primary,.on):hover,html body #sideMenu button:hover{border-color:var(--ac)!important}
+@media(prefers-reduced-motion:reduce){html body *{animation:none!important;transition:none!important}}
+html body:not(.home-on):is(*,#_)::before,html body:not(.home-on):is(*,#_)::after,html body:is(*,#_) main::before,html body:is(*,#_) main::after{display:none!important}
+html:is(*,#_),html body:is(*,#_) :is(main,main>*,#host){background:var(--bg,#0f1016)!important}
+html:has(body.bx-period-day):is(*,#_){background:#f5f6f9!important}
+html body:is(*,#_) #sideMenu button[aria-current] :is(span,svg),html body:is(*,#_) .bl-nav button.on svg{color:#fff!important;stroke:#fff}
+html body #sideMenu#sideMenu#sideMenu button[aria-current]{background:var(--ac)!important;border-color:var(--ac)!important}
+/* Responsive va dizayn tizimi: 4/8/16/24 oraliq, moslashuvchan shrift, 44px bosish joyi */
+html body{--s2:8px;--s4:16px;--s6:24px}
+html body.home-on #home .bl h1{font-size:clamp(24px,3.2vw,36px)!important;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+html body:is(*,#_) .bl p{line-height:1.55;max-width:65ch}
+html body:is(*,#_) :is(.bl-card,.bl-join,#goHost){padding:clamp(16px,2.2vw,24px)!important}
+html body:is(*,#_) :is(main,#moreDlg) :is(button:not(.sm-burger),select,input:not([type=checkbox],[type=radio],[type=range])){min-height:44px}
+html body .bl-apps{grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:var(--s2)}
+@media(max-width:700px){
+  html body.home-on #home .bl .bl-nav.bl-nav{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;justify-content:flex-start!important;gap:var(--s2);padding:var(--s2)!important;scrollbar-width:none;max-width:100%;min-width:0}
+  html body.home-on #home .bl .bl-nav button{flex:0 0 auto!important;width:auto!important;min-width:68px!important;min-height:52px;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px 10px!important}
+  html body.home-on #home .bl .bl-nav button span{display:block!important;position:static!important;width:auto!important;height:auto!important;clip:auto!important;opacity:1!important;font-size:11px!important;white-space:nowrap}
+  html body.home-on #home .bl .bl-brand{display:none!important}
+  html body .bl-apps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+#moreDlg b,#moreDlg small{display:block}
+
+/* Hot apps: Birlash Games kattaroq */
+.bl-apps [data-app=games]{grid-column:1/-1;order:-1}
+html body #home .bl .bl-apps [data-app=games]{min-height:110px;justify-content:center;padding:22px!important}
+html body #home .bl .bl-apps [data-app=games] b{font-size:28px}
+html body #home .bl .bl-apps [data-app=games] small{font-size:15px}
+.more-grid .gx-art{font-size:26px}
