@@ -43,7 +43,8 @@
 .wd input::placeholder{-webkit-text-fill-color:#6b6890}
 
 /* Tez yozish (telefon) */
-body.wd-open .chat,body.wd-open .gr-bar{display:none!important}
+body.wd-open .gr-bar{display:none!important}
+body.wd-open .chat{z-index:10000}
 .wd form{flex-wrap:wrap}.wd form input{flex:1 1 0;min-height:56px}
 .wd form button.wd-send{flex:0 0 64px;min-height:56px;font-size:24px}
 .wd form .wd-hint{flex:1 1 100%}
