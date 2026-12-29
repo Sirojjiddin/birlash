@@ -1,0 +1,55 @@
+.chat .chat-panel{background:#f4f5fb;color:#1f2140;border:0;border-radius:22px;box-shadow:0 18px 50px #14123a55;width:min(94vw,370px);height:min(70vh,520px)}
+.chat .chat-head{background:#35308a;color:#fff;border:0;padding:14px}
+.chat .chat-head :is(.chat-x,.chat-online,.chat-grip){color:#d9d7ff}
+.chat .chat-list{gap:6px;padding:14px 12px}
+.chat .chat-msg{background:#fff;color:#1f2140;border:0;border-radius:18px 18px 18px 5px;padding:9px 13px;box-shadow:0 1px 2px #1f214022}
+.chat .chat-msg.me{background:#5146e5;color:#fff;border-radius:18px 18px 5px 18px}
+.chat .chat-msg.host:not(.me){background:#fff1cc}
+.chat .chat-who{color:#5146e5}.chat .chat-msg.host:not(.me) .chat-who{color:#8a5a00}.chat .chat-msg.me .chat-who{color:#dedbff}
+.chat .chat-time,.chat .chat-empty{color:inherit;opacity:.6}
+.chat .chat-form{background:#fff;padding:10px;border:0}
+.chat .chat-form input{background:#eef0fa;color:#1f2140;border:2px solid transparent;border-radius:999px;padding:10px 15px}
+.chat .chat-form input:focus{border-color:#5146e5;outline:0}
+.chat .chat-send{background:#5146e5;color:#fff;border:0;border-radius:50%;width:44px;height:44px;min-width:44px;padding:0}
+.chat .chat-fab{background:#5146e5;border:3px solid #fff}
+.gr-bar{position:fixed;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));z-index:10001;display:flex;gap:2px;background:#000a;border-radius:99px;padding:4px}.gr-bar[hidden]{display:none}
+.gr-bar button{background:none;border:0;font-size:20px;padding:4px;min-width:0}#floaty{z-index:10002;pointer-events:none}
+.wd ol.tower{border-bottom:8px solid #166534;padding:0 6%}
+.wd ol.tower li{margin:0;border-radius:0;border:3px solid #7c2d12;border-bottom-width:0;background:#fed7aa}
+.wd ol.tower li:first-child{border-radius:14px 14px 0 0;border-top:12px solid #b91c1c}
+.wd ol.tower.grew li:first-child{animation:floor .45s ease-out}@keyframes floor{from{transform:translateY(-28px);opacity:0}}
+.hprof{margin-bottom:14px}.hp-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.hp-row b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#hpIcon{font-size:26px}
+#hpForm{display:flex;flex-direction:column;gap:8px}#hpForm[hidden],#hpShow[hidden]{display:none}#hpName{width:100%;box-sizing:border-box}
+#hpAvs{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}#hpAvs button{min-width:0;padding:4px 0;font-size:20px;background:transparent;border:2px solid transparent;border-radius:8px}#hpAvs button.on{border-color:#6b5cff;background:#6b5cff33}
+.wd [style*="grid-area"],.wd [style*="grid-area"] *,.wd input,.wd select,.wd option{color:#1e1b4b!important;-webkit-text-fill-color:#1e1b4b!important}
+.wd input,.wd select,.wd [style*="grid-area"]{background-color:#fff}
+.chat .chat-chip{color:#1f2140!important}
+.gr-bar{right:auto;left:50%;transform:translateX(-50%);white-space:nowrap}
+.gr-bar button{background:none!important;box-shadow:none!important;min-height:0;width:36px;height:36px;margin:0;flex:none}
+.wd,.bg,.mg{padding-bottom:64px!important}
+.gr-bar{left:auto;right:4px;top:50%;bottom:auto;transform:translateY(-50%);flex-direction:column;border-radius:22px}
+.gr-bar button{width:32px;height:32px;font-size:19px}
+.wd,.bg,.mg{padding-right:52px!important;padding-bottom:12px!important}
+#floaty .fe-text{font-size:16px;white-space:nowrap;background:#35308a;color:#fff;border-radius:99px;padding:6px 14px}
+.bl .bl-roles>*{min-height:340px!important;padding:34px!important}
+.bl .bl-roles>* b{font-size:34px!important}.bl .bl-roles>* small{font-size:17px!important}
+.bl .bl-roles .bl-ico{width:76px!important;height:76px!important}.bl .bl-roles .bl-ico svg{width:40px;height:40px}
+.bl .bl-chips .go{font-size:18px!important;padding:14px 22px!important}
+
+/* Javob berish va ovoz yozish */
+.chat .chat-msg{position:relative;padding-right:34px}
+.chat .chat-reply-btn{position:absolute;right:4px;bottom:4px;border:0;background:transparent;color:inherit;opacity:.55;cursor:pointer;padding:4px 6px}
+.chat .chat-quote{display:block;width:100%;text-align:left;margin:4px 0;padding:4px 8px;border:0;border-left:3px solid currentColor;border-radius:6px;background:#8884;color:inherit;cursor:pointer;font:inherit;font-size:13px;overflow:hidden}
+.chat .chat-quote b,.chat .chat-quote span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat .chat-msg.flash{outline:3px solid #fbbf24}
+.chat .chat-bar{display:flex;gap:8px;align-items:center;padding:8px 10px;background:#fff;color:#1f2140;border-top:1px solid #e3e4f2}
+.chat .chat-bar[hidden],.chat .chat-form[hidden]{display:none}
+.chat .chat-bar-text{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chat .chat-bar button{border:0;border-radius:999px;padding:8px 14px;cursor:pointer;background:#eef0fa;color:#1f2140}
+.chat .chat-bar .chat-bar-ok{background:#5146e5;color:#fff}
+
+/* Rasm ko'ruvchi */
+.img-view{position:fixed;inset:0;z-index:100005;background:#000e;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:none}
+.img-view img{max-width:96vw;max-height:80vh;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.img-view-bar{position:absolute;bottom:calc(16px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);display:flex;gap:12px}
+.img-view-bar button{width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:#1e1b4b;font-size:24px;cursor:pointer}
